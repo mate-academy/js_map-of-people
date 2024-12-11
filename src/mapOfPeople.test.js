@@ -29,6 +29,7 @@ test('Single person reentering', () => {
     .toEqual([23]);
 
   expect([...map.values()])
+
     .toEqual([2]);
 });
 
